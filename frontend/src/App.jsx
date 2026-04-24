@@ -12,6 +12,7 @@ import Profile from './pages/Profile';
 import AIDashboard from './pages/AIDashboard';
 import Calendar from './pages/Calendar';
 import InviteAccept from './pages/InviteAccept';
+import Landing from './pages/Landing';
 
 const ProtectedRoute = ({ children }) => {
   const { user, loading } = useAuth();
@@ -38,7 +39,7 @@ const AppRoutes = () => {
     <Routes>
       <Route path="/login" element={user ? <Navigate to="/" replace /> : <Login />} />
       <Route path="/signup" element={user ? <Navigate to="/" replace /> : <Signup />} />
-      <Route path="/" element={<ProtectedRoute><AppLayout><Dashboard /></AppLayout></ProtectedRoute>} />
+      <Route path="/" element={user ? <ProtectedRoute><AppLayout><Dashboard /></AppLayout></ProtectedRoute> : <Landing />} />
       <Route path="/projects" element={<ProtectedRoute><AppLayout><Projects /></AppLayout></ProtectedRoute>} />
       <Route path="/projects/:projectId/tasks" element={<ProtectedRoute><AppLayout><Tasks /></AppLayout></ProtectedRoute>} />
       <Route path="/ai" element={<ProtectedRoute><AppLayout><AIDashboard /></AppLayout></ProtectedRoute>} />

@@ -47,8 +47,8 @@ const InviteAccept = () => {
   return (
     <div className="auth-page">
       <div className="auth-card animate-fade-in text-center">
-        <div className="w-14 h-14 rounded-xl bg-primary-600 flex items-center justify-center mx-auto mb-4 shadow-lg shadow-primary-200">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        <div className="h-20 flex items-center justify-center mx-auto mb-4 bg-transparent">
+          <img src="/logo.png" alt="TaskFlow AI" className="h-full w-auto object-contain" />
         </div>
         <h1 className="text-2xl font-bold text-surface-900 mb-1">
           TaskFlow <span className="text-primary-600">AI</span>

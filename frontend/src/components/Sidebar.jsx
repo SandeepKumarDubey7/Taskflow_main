@@ -30,8 +30,8 @@ const Sidebar = () => {
       <div className="h-14 flex items-center justify-between px-4 border-b border-surface-200">
         {!collapsed && (
           <Link to="/" className="flex items-center gap-2.5 no-underline">
-            <div className="w-7 h-7 rounded-lg bg-primary-600 flex items-center justify-center">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            <div className="h-8 flex items-center justify-center bg-transparent">
+              <img src="/logo.png" alt="TaskFlow AI" className="h-full w-auto object-contain" />
             </div>
             <span className="font-bold text-surface-900 text-sm tracking-tight">TaskFlow</span>
             <span className="text-primary-600 text-[10px] font-semibold bg-primary-50 px-1.5 py-0.5 rounded-md">AI</span>

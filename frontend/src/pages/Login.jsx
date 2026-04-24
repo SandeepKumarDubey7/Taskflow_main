@@ -31,8 +31,8 @@ const Login = () => {
     <div className="auth-page">
       <div className="auth-card animate-fade-in">
         <div className="text-center mb-8">
-          <div className="w-12 h-12 rounded-xl bg-primary-600 flex items-center justify-center mx-auto mb-4 shadow-lg shadow-primary-200">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          <div className="h-20 flex items-center justify-center mx-auto mb-4 bg-transparent">
+            <img src="/logo.png" alt="TaskFlow AI" className="h-full w-auto object-contain" />
           </div>
           <h1 className="text-2xl font-bold text-surface-900">Welcome back</h1>
           <p className="text-surface-400 mt-1 text-sm">Sign in to your TaskFlow AI workspace</p>
